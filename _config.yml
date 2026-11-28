@@ -29,9 +29,9 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/moemoekyun093"
-#    - label: "LinkedIn"                       # FILL IN: paste your LinkedIn URL and uncomment these 3 lines
-#      icon: "fab fa-fw fa-linkedin"
-#      url: "https://www.linkedin.com/in/YOUR-ID"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/aditya-agrawal-a78270287"
 
 footer:
   links:
