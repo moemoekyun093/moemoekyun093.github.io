@@ -1,12 +1,18 @@
 ---
-title: "Publications"
+title: "Preprints and Publications"
 permalink: /publications/
 ---
 
-<!-- FILL IN: list papers newest first. Bold your own name. -->
+<!-- Newest first. Copy a block to add a new paper. -->
 
-1. **Aditya Agrawal**, Co-author One, Co-author Two.
-   *Paper title.* Venue, Year. [PDF](#) · [Code](#)
+**Constrained Tabular Generation: Exact Conditioning of Arbitrary Markov Processes**<br>
+**Aditya Abhishek Agrawal**, Indradyumna Roy, Vikas Garg<br>
+*In submission to ICLR 2027* · Sep. 2026<br>
+[OpenReview](https://openreview.net/forum?id=peEMbaoJEy){: .btn .btn--primary .btn--small}
+[PDF](https://openreview.net/pdf?id=peEMbaoJEy){: .btn .btn--inverse .btn--small}
 
-2. Co-author One, **Aditya Agrawal**.
-   *Paper title.* Workshop / arXiv, Year. [PDF](#)
+**Are your Preference Models Aligned? Stackelberg Games for Alignment**<br>
+Riccardo Formenti, **Aditya Abhishek Agrawal**, Vikas Garg<br>
+*In submission to ICLR 2027* · Sep. 2026<br>
+[arXiv](https://arxiv.org/abs/2610.15008){: .btn .btn--primary .btn--small}
+[PDF](https://arxiv.org/pdf/2610.15008){: .btn .btn--inverse .btn--small}
