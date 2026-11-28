@@ -3,15 +3,10 @@ title: "CV"
 permalink: /cv/
 ---
 
-<!-- FILL IN: upload your CV as assets/cv.pdf, then this link works. -->
-
 [Download my CV (PDF)](/assets/cv.pdf){: .btn .btn--primary}
 
 ## Education
-- **Degree, University** — Years. GPA / honours.
 
-## Experience
-- **Role, Organisation** — Dates. One line on what you did.
-
-## Skills
-- Languages, frameworks, tools.
+**Indian Institute of Technology Bombay** · Oct. 2022 – Jun. 2026<br>
+B.Tech. in Computer Science and Engineering *with Honors* — GPA: 9.77/10, rank 5/193<br>
+Minor in Mathematics — GPA: 10.0/10

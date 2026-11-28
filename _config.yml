@@ -7,7 +7,6 @@ minimal_mistakes_skin: "default"   # lilac colours live in assets/css/main.scss
 
 locale: "en-US"
 title: "Aditya Agrawal"                        # FILL IN: name shown in the top bar
-logo: "/assets/images/profile.jpg"
 description: "Personal academic website of Aditya Agrawal."   # FILL IN: used by search engines
 url: "https://moemoekyun093.github.io"
 baseurl: ""
@@ -20,7 +19,6 @@ search: true
 author:
   name: "Aditya Agrawal"                       # FILL IN
   avatar: "/assets/images/profile.jpg"
-  bio: "Research Assistant at Aalto University. Interested in probability theory and Markov chains."
   location: "Helsinki, Finland"
   links:
     - label: "Email"
