@@ -1,0 +1,40 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* ==========================================================================
+   Lilac colour scheme — change these hex values to tweak the palette
+   ========================================================================== */
+
+$lilac:        #b59fd8;   // main lilac
+$lilac-deep:   #6e4f9e;   // darker lilac for links/text (readable contrast)
+$lilac-pale:   #f4effa;   // very light lilac for backgrounds
+
+$primary-color:             $lilac;
+$background-color:          #fdfcff;
+$text-color:                #2e2838;
+$muted-text-color:          #6c6478;
+$border-color:              #e3daf0;
+$link-color:                $lilac-deep;
+$link-color-hover:          darken($lilac-deep, 10%);
+$link-color-visited:        $lilac-deep;
+$masthead-link-color:       $text-color;
+$masthead-link-color-hover: $lilac-deep;
+$navicon-link-color-hover:  $lilac-pale;
+$footer-background-color:   $lilac-pale;
+$code-background-color:     $lilac-pale;
+$form-background-color:     $lilac-pale;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Small lilac accents */
+.masthead { border-bottom: 3px solid $lilac; }
+.page__title { color: $lilac-deep; }
+.page__content h2 { border-bottom-color: $border-color; }
+.author__avatar img { border-color: $lilac; }
+.greedy-nav .visible-links a:before { background: $lilac; }
+.btn--primary { background-color: $lilac-deep; }
+::selection { background: $lilac; color: #fff; }

@@ -1,0 +1,73 @@
+# =====================================================================
+#  SITE SETTINGS  —  edit the values marked "FILL IN"
+# =====================================================================
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"   # lilac colours live in assets/css/main.scss
+
+locale: "en-US"
+title: "Aditya Agrawal"                        # FILL IN: name shown in the top bar
+subtitle: "PhD applicant"                      # FILL IN (or delete this line)
+description: "Personal academic website of Aditya Agrawal."   # FILL IN: used by search engines
+url: "https://moemoekyun093.github.io"
+baseurl: ""
+repository: "moemoekyun093/moemoekyun093.github.io"
+search: true
+
+# ---------------------------------------------------------------------
+#  SIDEBAR PROFILE (appears on the left of every page)
+# ---------------------------------------------------------------------
+author:
+  name: "Aditya Agrawal"                       # FILL IN
+  avatar: # "/assets/images/profile.jpg"       # FILL IN: upload a photo to assets/images/ and uncomment
+  bio: "One-line intro, e.g. research interests in machine learning." # FILL IN
+  location: "City, Country"                    # FILL IN
+  email: # "you@example.com"                   # FILL IN (uncomment)
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:you@example.com"            # FILL IN
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/"       # FILL IN (or delete these 3 lines)
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/moemoekyun093"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/"         # FILL IN (or delete these 3 lines)
+
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/moemoekyun093"
+
+# ---------------------------------------------------------------------
+#  Build settings (no need to touch)
+# ---------------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+permalink: /:categories/:title/
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
