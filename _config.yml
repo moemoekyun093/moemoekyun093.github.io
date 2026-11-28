@@ -7,7 +7,7 @@ minimal_mistakes_skin: "default"   # lilac colours live in assets/css/main.scss
 
 locale: "en-US"
 title: "Aditya Agrawal"                        # FILL IN: name shown in the top bar
-subtitle: "PhD applicant"                      # FILL IN (or delete this line)
+logo: "/assets/images/profile.jpg"
 description: "Personal academic website of Aditya Agrawal."   # FILL IN: used by search engines
 url: "https://moemoekyun093.github.io"
 baseurl: ""
@@ -19,23 +19,19 @@ search: true
 # ---------------------------------------------------------------------
 author:
   name: "Aditya Agrawal"                       # FILL IN
-  avatar: # "/assets/images/profile.jpg"       # FILL IN: upload a photo to assets/images/ and uncomment
-  bio: "One-line intro, e.g. research interests in machine learning." # FILL IN
-  location: "City, Country"                    # FILL IN
-  email: # "you@example.com"                   # FILL IN (uncomment)
+  avatar: "/assets/images/profile.jpg"
+  bio: "Research Assistant at Aalto University. Interested in probability theory and Markov chains."
+  location: "Helsinki, Finland"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:you@example.com"            # FILL IN
-    - label: "Google Scholar"
-      icon: "fas fa-fw fa-graduation-cap"
-      url: "https://scholar.google.com/"       # FILL IN (or delete these 3 lines)
+      url: "mailto:moemoekyun093@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/moemoekyun093"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/"         # FILL IN (or delete these 3 lines)
+#    - label: "LinkedIn"                       # FILL IN: paste your LinkedIn URL and uncomment these 3 lines
+#      icon: "fab fa-fw fa-linkedin"
+#      url: "https://www.linkedin.com/in/YOUR-ID"
 
 footer:
   links:
