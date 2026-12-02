@@ -10,7 +10,7 @@ Where to edit:
 | Main introduction (home page) | `index.md` |
 | Research projects | `_pages/research.md` |
 | Publications | `_pages/publications.md` |
-| Notes page | `_pages/notes.md` (PDFs live in the `notes` repo) |
+| Notes page | `_pages/notes.md`, PDFs in `assets/notes/` |
 | CV page / PDF | `_pages/cv.md`, upload `assets/cv.pdf` |
 | Top menu | `_data/navigation.yml` |
 | Colours | `assets/css/main.scss` |

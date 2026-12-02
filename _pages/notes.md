@@ -5,7 +5,7 @@ permalink: /notes/
 
 Some notes I have written.
 
-<!-- Newest first. Copy a block to add new notes; PDF links point into the notes repo. -->
+<!-- Newest first. Copy a block to add new notes; PDFs go in assets/notes/. -->
 
 **Discrete Probability and Stochastic Processes**<br>
-[PDF](https://github.com/moemoekyun093/notes/blob/main/discrete-probability-stochastic-processes/notes.pdf){: .btn .btn--primary .btn--small}
+[PDF](/assets/notes/discrete-probability-stochastic-processes.pdf){: .btn .btn--primary .btn--small}
