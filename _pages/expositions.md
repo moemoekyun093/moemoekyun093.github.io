@@ -1,5 +1,5 @@
 ---
-title: "Notes"
+title: "Presentations"
 permalink: /notes/expositions/
 ---
 
