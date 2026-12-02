@@ -3,7 +3,7 @@ title: "Notes"
 permalink: /notes/
 ---
 
-Expository notes I've written, mostly on probability and Markov chains. Everything here lives in my [notes repository](https://github.com/moemoekyun093/notes) on GitHub.
+Some notes I have written.
 
 <!-- Newest first. Copy a block to add new notes; PDF links point into the notes repo. -->
 
