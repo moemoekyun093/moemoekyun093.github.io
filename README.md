@@ -11,6 +11,7 @@ Where to edit:
 | Research projects | `_pages/research.md` |
 | Publications | `_pages/publications.md` |
 | Notes page | `_pages/notes.md`, PDFs in `assets/notes/` |
+| Expositions (sub-tab of Notes) | `_pages/expositions.md`, PDFs in `assets/expositions/` |
 | CV page / PDF | `_pages/cv.md`, upload `assets/cv.pdf` |
 | Top menu | `_data/navigation.yml` |
 | Colours | `assets/css/main.scss` |
