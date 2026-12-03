@@ -7,7 +7,7 @@ permalink: /notes/
 
 Some notes I have written.
 
-<!-- Newest first. Copy a block to add new notes; PDFs go in assets/notes/. -->
-
-**Discrete Probability and Stochastic Processes**<br>
-[PDF](/assets/notes/discrete-probability-stochastic-processes.pdf){: .btn .btn--primary .btn--small}
+<!-- Newest first. Copy a doc-item line to add one; PDFs go in assets/notes/. -->
+<div class="doc-list">
+<div class="doc-item"><strong>Discrete Probability and Stochastic Processes</strong><a class="btn btn--primary btn--small" href="/assets/notes/discrete-probability-stochastic-processes.pdf">PDF</a></div>
+</div>

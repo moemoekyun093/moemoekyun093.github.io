@@ -40,3 +40,15 @@ $form-background-color:     $lilac-pale;
 ::selection { background: $lilac; color: #fff; }
 /* Hide the site name in the top-left of the menu bar */
 .masthead .site-title { display: none; }
+
+/* Notes / Presentations lists: title on the left, PDF button on the right */
+.doc-list { margin: 1em 0; }
+.doc-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  padding: 0.6em 0;
+  border-bottom: 1px solid $border-color;
+}
+.doc-item .btn { margin: 0; flex-shrink: 0; }
