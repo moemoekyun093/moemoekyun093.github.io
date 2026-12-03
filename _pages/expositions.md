@@ -3,7 +3,7 @@ title: "Presentations"
 permalink: /notes/expositions/
 ---
 
-[Notes](/notes/){: .btn .btn--inverse} [Expositions](/notes/expositions/){: .btn .btn--primary}
+[Notes](/notes/){: .btn .btn--inverse} [Presentations](/notes/expositions/){: .btn .btn--primary}
 
 Some presentations I have given.
 
