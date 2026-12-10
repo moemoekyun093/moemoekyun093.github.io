@@ -11,7 +11,7 @@ permalink: /publications/
 [OpenReview](https://openreview.net/forum?id=peEMbaoJEy){: .btn .btn--primary .btn--small}
 [PDF](https://openreview.net/pdf?id=peEMbaoJEy){: .btn .btn--inverse .btn--small}
 
-**Are your Preference Models Aligned? Stackelberg Games for Alignment**<br>
+**Can you trust your preference models?**<br>
 [Riccardo Formenti](https://www.linkedin.com/in/riccardo-formenti/), **Aditya Abhishek Agrawal**, [Vikas Garg](https://users.aalto.fi/~gargv3/)<br>
 *In submission to ICLR 2027*<br>
 [arXiv](https://arxiv.org/abs/2610.15008){: .btn .btn--primary .btn--small}
